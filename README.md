@@ -100,10 +100,10 @@ See [LICENSE](LICENSE) - the package code is © Chalii Designs, all rights reser
 
 **Chalii Designs** - design & engineering studio by Chalii wa UX/UI - [@chaliiwaui](https://github.com/chaliiwaui)
 
-- 📧 Email: me@makindajackson.com
-- 💼 LinkedIn: [Jackson Makinda](https://linkedin.com/in/makindajack)
-- 🎨 Dribbble: [@makindajack](https://dribbble.com/makindajack)
-- 🐦 Twitter: [@makindajack](https://twitter.com/makindajack)
+- 📧 Email: me@chaliidesigns.com
+- 💼 LinkedIn: [Jackson Makinda](https://linkedin.com/in/chaliidesigns)
+- 🎨 Dribbble: [@chaliidesigns](https://dribbble.com/chaliidesigns)
+- 🐦 X: [@chaliidesigns](https://x.com/chaliidesigns)
 
 Part of the **Chalii** design ecosystem - [Icons](https://github.com/chaliidesigns/chalii-icons) • [Themes](https://github.com/chaliidesigns/chalii-themes) • [Sublime Themes](https://github.com/chaliidesigns/chalii-sublime) • [Zed](https://github.com/chaliidesigns/chalii-zed) • [Obsidian](https://github.com/chaliidesigns/chalii-obsidian)
 
